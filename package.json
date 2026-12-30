@@ -1,0 +1,21 @@
+{
+  "name": "dsa-typescript",
+  "version": "1.0.0",
+  "description": "Data Structures and Algorithms in TypeScript",
+  "scripts": {
+    "solve": "tsx",
+    "check": "tsc --noEmit",
+    "format": "prettier --write ."
+  },
+  "keywords": [],
+  "author": "Sunny Sharma",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}
